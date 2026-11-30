@@ -1,13 +1,13 @@
 {
-  "version": "3.4.2",
+  "version": "3.4.3",
   "platforms": {
     "aarch64-linux": {
-      "url": "https://registry.npmjs.org/@polar-sh/cli-linux-arm64/-/cli-linux-arm64-3.4.2.tgz",
-      "hash": "sha512-j/vcN+qy3+XYNRfz+rzwJG/kwbPoE4EFNVOpNiT8ZIjtb0RgqQEJa4GI1/v03xVmdSSYLAmzfaCw8Uhsb26i1A=="
+      "url": "https://registry.npmjs.org/@polar-sh/cli-linux-arm64/-/cli-linux-arm64-3.4.3.tgz",
+      "hash": "sha512-jnjmHfAD5rQFmKZc4WyAmy1emWJryKxruQuQOnp7EmflylDDbSIyODTWNN0aSP//mNkDZGiYQXJj10K6rH2f4Q=="
     },
     "x86_64-linux": {
-      "url": "https://registry.npmjs.org/@polar-sh/cli-linux-x64/-/cli-linux-x64-3.4.2.tgz",
-      "hash": "sha512-esjpUhh3ISC7wSGjZm3Mrt4EX6td7QTjMuQdU8ji4JLKWxmto83Tn8bdr1cheUg6QcTlj9/tvRR+QL/DIytziQ=="
+      "url": "https://registry.npmjs.org/@polar-sh/cli-linux-x64/-/cli-linux-x64-3.4.3.tgz",
+      "hash": "sha512-//3iqp2II7dZiZmxr2OHJQCvSQp5z46VDFlorcJ3RD9nMC/WBVcSPEH+MPPfG8FlFMyNfzjLFxOzDo83bN0img=="
     }
   }
 }
